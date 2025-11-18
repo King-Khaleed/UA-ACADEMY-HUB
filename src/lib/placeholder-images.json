@@ -1,3 +1,34 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A wide shot of a modern and welcoming school campus under a clear sky.",
+      "imageUrl": "https://images.unsplash.com/photo-1763328446152-30365632bd02?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzY2hvb2wlMjBjYW1wdXN8ZW58MHx8fHwxNzYzMzk2NzUyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "school campus"
+    },
+    {
+      "id": "about-us-image",
+      "description": "A diverse group of happy students collaborating on a project in a bright classroom.",
+      "imageUrl": "https://images.unsplash.com/photo-1721468184185-214871ec4411?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzdHVkZW50cyUyMGxlYXJuaW5nfGVufDB8fHx8MTc2MzQ1MTM3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "students learning"
+    },
+    {
+      "id": "nursery-program",
+      "description": "Young children engaged in playful learning activities in a colorful nursery classroom.",
+      "imageUrl": "https://images.unsplash.com/photo-1588348442528-85c6fa3b0440?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bnVyc2VyeSUyMHNjaG9vbHxlbnwwfHx8fDE3NjM0NTEzNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "nursery school"
+    },
+    {
+      "id": "primary-program",
+      "description": "Primary school students raising their hands, eager to answer a question in class.",
+      "imageUrl": "https://images.unsplash.com/photo-1504169448388-60f322bebb2c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cHJpbWFyeSUyMHNjaG9vbHxlbnwwfHx8fDE3NjM0NTEzNzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "primary school"
+    },
+    {
+      "id": "secondary-program",
+      "description": "Secondary school students in a science lab, conducting an experiment with focus.",
+      "imageUrl": "https://images.unsplash.com/photo-1581093577421-f561a654a353?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzY2llbmNlJTIwbGFifGVufDB8fHx8MTc2MzQyMDkwMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "science lab"
+    }
+  ]
 }
