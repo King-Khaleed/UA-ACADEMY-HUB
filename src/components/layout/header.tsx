@@ -9,10 +9,11 @@ import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { cn } from "@/lib/utils";
 
 const navLinks = [
-  { href: "#about", label: "About Us" },
-  { href: "#programs", label: "Programs" },
-  { href: "#admissions", label: "Admissions" },
-  { href: "#contact", label: "Contact" },
+  { href: "/about", label: "About Us" },
+  { href: "/programs", label: "Programs" },
+  { href: "/gallery", label: "Gallery" },
+  { href: "/admissions", label: "Admissions" },
+  { href: "/contact", label: "Contact" },
 ];
 
 export function Header() {
@@ -27,9 +28,7 @@ export function Header() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const handleLinkClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
-    e.preventDefault();
-    document.querySelector(href)?.scrollIntoView({ behavior: 'smooth' });
+  const handleLinkClick = () => {
     setMobileMenuOpen(false);
   };
 
@@ -49,7 +48,7 @@ export function Header() {
             <Link
               key={link.href}
               href={link.href}
-              onClick={(e) => handleLinkClick(e, link.href)}
+              onClick={handleLinkClick}
               className="text-sm font-medium text-foreground/80 transition-colors hover:text-primary"
             >
               {link.label}
@@ -66,7 +65,7 @@ export function Header() {
             </SheetTrigger>
             <SheetContent side="right">
               <div className="flex flex-col gap-6 p-6">
-                <Link href="#" className="flex items-center gap-2">
+                <Link href="/" className="flex items-center gap-2">
                   <Logo />
                 </Link>
                 <nav className="flex flex-col gap-4">
@@ -74,7 +73,7 @@ export function Header() {
                     <Link
                       key={link.href}
                       href={link.href}
-                      onClick={(e) => handleLinkClick(e, link.href)}
+                      onClick={handleLinkClick}
                       className="text-lg font-medium text-foreground/80 transition-colors hover:text-primary"
                     >
                       {link.label}

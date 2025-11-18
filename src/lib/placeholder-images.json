@@ -29,6 +29,30 @@
       "description": "Secondary school students in a science lab, conducting an experiment with focus.",
       "imageUrl": "https://images.unsplash.com/photo-1581093577421-f561a654a353?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxzY2llbmNlJTIwbGFifGVufDB8fHx8MTc2MzQyMDkwMXww&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "science lab"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Students playing soccer on a green field during a sunny day.",
+      "imageUrl": "https://images.unsplash.com/photo-1725622428670-40a7e9add82f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzdHVkZW50cyUyMHNwb3J0c3xlbnwwfHx8fDE3NjMzODE0MTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "students sports"
+    },
+    {
+      "id": "gallery-2",
+      "description": "A school library with shelves full of books and students reading quietly.",
+      "imageUrl": "https://images.unsplash.com/photo-1623031345438-387dd3c45e9f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzY2hvb2wlMjBsaWJyYXJ5fGVufDB8fHx8MTc2MzQ1MTYyNHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "school library"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Students performing on stage during a school play.",
+      "imageUrl": "https://images.unsplash.com/photo-1603354350266-a8de3496163b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxzY2hvb2wlMjBwbGF5fGVufDB8fHx8MTc2MzQ1MTYyNXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "school play"
+    },
+    {
+      "id": "gallery-4",
+      "description": "An art class with colorful paintings and drawings displayed on the walls.",
+      "imageUrl": "https://images.unsplash.com/photo-1535673774336-ef95d2851cf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcnQlMjBjbGFzc3xlbnwwfHx8fDE3NjM0MDY5NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "art class"
     }
   ]
 }

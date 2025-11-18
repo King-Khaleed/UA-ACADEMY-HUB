@@ -58,7 +58,7 @@ export function AdmissionsSection() {
         </div>
         <div className="mt-12 text-center">
           <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-primary/90">
-            <Link href="#contact">
+            <Link href="/contact">
               Start Your Application
             </Link>
           </Button>

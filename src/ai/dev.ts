@@ -1,4 +1,1 @@
-import { config } from 'dotenv';
-config();
-
-import '@/ai/flows/route-inquiries-with-ai.ts';
+// This file is no longer needed after removing the AI feature.

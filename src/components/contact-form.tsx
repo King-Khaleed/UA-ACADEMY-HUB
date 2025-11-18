@@ -4,7 +4,6 @@ import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { z } from "zod";
 import { useToast } from "@/hooks/use-toast";
-import { submitInquiry } from "@/app/actions";
 import { Button } from "@/components/ui/button";
 import {
   Form,
@@ -44,22 +43,19 @@ export function ContactForm() {
 
   async function onSubmit(values: FormValues) {
     setIsSubmitting(true);
+    // Simulate a network request
+    await new Promise(resolve => setTimeout(resolve, 1000));
+    
     try {
-      const result = await submitInquiry(values.message);
+      // Here you would typically send the form data to your backend
+      console.log("Form values:", values);
 
-      if (result.requiresManualHandling) {
-        toast({
-          title: "Inquiry Received",
-          description: "Thank you for your message. It has been flagged for personal attention and a representative will contact you shortly.",
-          variant: "default",
-        });
-      } else {
-        toast({
-          title: "Inquiry Received",
-          description: `Thank you for your message. We've routed it to our ${result.suggestedDepartment || 'support'} team.`,
-          variant: "default",
-        });
-      }
+      toast({
+        title: "Message Sent!",
+        description: "Thank you for your message. We will get back to you shortly.",
+        variant: "default",
+      });
+      
       form.reset();
     } catch (error) {
       console.error("Failed to submit inquiry:", error);

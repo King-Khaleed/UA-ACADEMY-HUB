@@ -30,12 +30,12 @@ export function HeroSection() {
           </p>
           <div className="mt-10 flex items-center justify-center gap-x-6">
             <Button asChild size="lg" className="bg-accent text-accent-foreground hover:bg-accent/90">
-              <Link href="#admissions">
+              <Link href="/admissions">
                 Enroll Now <ArrowRight className="ml-2" />
               </Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="text-primary-foreground border-primary-foreground hover:bg-primary-foreground hover:text-primary">
-              <Link href="#programs">
+              <Link href="/programs">
                 Our Programs
               </Link>
             </Button>

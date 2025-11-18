@@ -3,6 +3,7 @@ import { AboutSection } from '@/components/sections/about';
 import { ProgramsSection } from '@/components/sections/programs';
 import { AdmissionsSection } from '@/components/sections/admissions';
 import { ContactSection } from '@/components/sections/contact';
+import { GallerySection } from '@/components/sections/gallery';
 
 export default function Home() {
   return (
@@ -10,6 +11,7 @@ export default function Home() {
       <HeroSection />
       <AboutSection />
       <ProgramsSection />
+      <GallerySection />
       <AdmissionsSection />
       <ContactSection />
     </div>
