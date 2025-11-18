@@ -53,6 +53,24 @@
       "description": "An art class with colorful paintings and drawings displayed on the walls.",
       "imageUrl": "https://images.unsplash.com/photo-1535673774336-ef95d2851cf3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxhcnQlMjBjbGFzc3xlbnwwfHx8fDE3NjM0MDY5NjZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "art class"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Smiling parent",
+      "imageUrl": "https://images.unsplash.com/photo-1633379210350-d34d27450e36?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwYXJlbnQlMjBzbWlsaW5nfGVufDB8fHx8MTc2MzQ1MjE3OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "parent smiling"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Happy student",
+      "imageUrl": "https://images.unsplash.com/photo-1553893304-448dd3e66fd1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3R1ZGVudCUyMGhhcHB5fGVufDB8fHx8MTc2MzM5ODEzMXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "student happy"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Pleased parent",
+      "imageUrl": "https://images.unsplash.com/photo-1598676598606-d184bdb5c500?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwYXJlbnQlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjM0NTIxNzh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "parent portrait"
     }
   ]
 }
